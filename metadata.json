@@ -1,0 +1,6 @@
+{
+  "name": "Zora — AI Asistent za Buđenje",
+  "description": "Osobni AI glasovni asistent i partner za jutarnju odgovornost s dolaznim VoIP pozivima, kognitivnom provjerom budnosti u stvarnom vremenu i dvostrukom eskalacijom.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
